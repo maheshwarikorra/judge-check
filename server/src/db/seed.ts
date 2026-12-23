@@ -1,3 +1,6 @@
+import fs from "node:fs";
+import path from "node:path";
+import { z } from "zod";
 import db from "./connection";
 
 export type SeedRecord = {
@@ -159,7 +162,67 @@ export const seedRecords: SeedRecord[] = [
   },
 ];
 
+const exportedLabelSchema = z
+  .object({
+    answer_id: z.number().int().positive().optional(),
+    question: z.string().trim().min(1).optional(),
+    label: z.enum(["pass", "fail"]),
+    reason: z.string().trim().min(1),
+  })
+  .refine(
+    (label) => label.answer_id !== undefined || label.question !== undefined,
+    "A label needs answer_id or question",
+  );
+
+const exportedLabelsSchema = z.array(exportedLabelSchema);
+
+type ExportedLabel = z.infer<typeof exportedLabelSchema>;
+
+type ExistingLabel = {
+  question: string;
+  label: "pass" | "fail";
+  reason: string;
+};
+
+const labelsPath = path.resolve(
+  __dirname,
+  "..",
+  "..",
+  "data",
+  "labels.json",
+);
+
+function loadLabelsFile(): ExportedLabel[] {
+  if (!fs.existsSync(labelsPath)) {
+    return [];
+  }
+
+  const parsed = exportedLabelsSchema.safeParse(
+    JSON.parse(fs.readFileSync(labelsPath, "utf8")),
+  );
+
+  if (!parsed.success) {
+    throw new Error(
+      `Invalid labels file: ${JSON.stringify(parsed.error.issues)}`,
+    );
+  }
+
+  return parsed.data;
+}
+
 const seed = db.transaction(() => {
+  const existingLabels = db
+    .prepare<[], ExistingLabel>(
+      `SELECT
+        answers.question,
+        labels.label,
+        labels.reason
+      FROM labels
+      JOIN answers ON answers.id = labels.answer_id`,
+    )
+    .all();
+  const labelsFromFile = loadLabelsFile();
+
   db.prepare("DELETE FROM answers").run();
 
   const insert = db.prepare(
@@ -168,6 +231,41 @@ const seed = db.transaction(() => {
 
   for (const record of seedRecords) {
     insert.run(record.question, record.sourceText, record.chatbotAnswer);
+  }
+
+  const answerIdByQuestion = new Map<string, number>();
+  const answerRows = db
+    .prepare<[], { id: number; question: string }>(
+      "SELECT id, question FROM answers",
+    )
+    .all();
+
+  for (const answer of answerRows) {
+    answerIdByQuestion.set(answer.question, answer.id);
+  }
+
+  const insertLabel = db.prepare<[number, "pass" | "fail", string]>(
+    `INSERT INTO labels (answer_id, label, reason)
+    VALUES (?, ?, ?)
+    ON CONFLICT(answer_id) DO NOTHING`,
+  );
+
+  for (const label of existingLabels) {
+    const answerId = answerIdByQuestion.get(label.question);
+    if (answerId !== undefined) {
+      insertLabel.run(answerId, label.label, label.reason);
+    }
+  }
+
+  for (const label of labelsFromFile) {
+    const answerId =
+      label.question !== undefined
+        ? answerIdByQuestion.get(label.question)
+        : label.answer_id;
+
+    if (answerId !== undefined) {
+      insertLabel.run(answerId, label.label, label.reason);
+    }
   }
 });
 

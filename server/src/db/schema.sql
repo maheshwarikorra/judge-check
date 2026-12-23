@@ -18,6 +18,7 @@ CREATE TABLE IF NOT EXISTS judgments (
   answer_id INTEGER PRIMARY KEY,
   verdict TEXT NOT NULL CHECK (verdict IN ('pass', 'fail')),
   reason TEXT NOT NULL,
+  model TEXT NOT NULL DEFAULT '',
   created_at TEXT NOT NULL DEFAULT CURRENT_TIMESTAMP,
   FOREIGN KEY (answer_id) REFERENCES answers(id) ON DELETE CASCADE
 );

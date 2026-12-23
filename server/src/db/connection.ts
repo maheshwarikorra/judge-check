@@ -20,4 +20,18 @@ const db = new Database(databasePath);
 db.pragma("foreign_keys = ON");
 db.exec(fs.readFileSync(schemaPath, "utf8"));
 
+type JudgmentColumn = {
+  name: string;
+};
+
+const judgmentColumns = db
+  .prepare<[], JudgmentColumn>("PRAGMA table_info(judgments)")
+  .all();
+
+if (!judgmentColumns.some((column) => column.name === "model")) {
+  db.exec(
+    "ALTER TABLE judgments ADD COLUMN model TEXT NOT NULL DEFAULT ''",
+  );
+}
+
 export default db;

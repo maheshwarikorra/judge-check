@@ -62,6 +62,48 @@ fieldset legend {
   line-height: 1.6;
 }
 
+.llm-response {
+  margin: 28px 0;
+  padding: 20px;
+  border-left: 4px solid #2457d6;
+  border-radius: 8px;
+  background: #f1f5ff;
+}
+
+.llm-response h3 {
+  margin: 0 0 12px;
+}
+
+.llm-response p {
+  margin-bottom: 12px;
+  line-height: 1.6;
+}
+
+.llm-response .judgment-verdict {
+  display: inline-block;
+  padding: 4px 10px;
+  border-radius: 999px;
+  font-size: 0.875rem;
+  font-weight: 700;
+}
+
+.judgment-verdict.pass {
+  background: #dff7e8;
+  color: #157347;
+}
+
+.judgment-verdict.fail {
+  background: #ffe0df;
+  color: #b42318;
+}
+
+.llm-response .judgment-meta,
+.llm-response .judgment-empty {
+  margin-bottom: 0;
+  color: #68748a;
+  font-size: 0.875rem;
+}
+
 fieldset {
   padding: 0;
   border: 0;

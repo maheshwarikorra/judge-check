@@ -8,6 +8,13 @@ type Label = {
   reason: string;
 };
 
+type Judgment = {
+  verdict: Verdict;
+  reason: string;
+  model: string;
+  created_at: string;
+};
+
 type RecordItem = {
   id: number;
   question: string;
@@ -15,6 +22,7 @@ type RecordItem = {
   chatbot_answer: string;
   created_at: string;
   label: Label | null;
+  judgment: Judgment | null;
 };
 
 type LabelResponse = {
@@ -158,6 +166,24 @@ function App() {
           <span>Chatbot answer</span>
           <p>{currentRecord.chatbot_answer}</p>
         </div>
+
+        <section className="llm-response">
+          <h3>LLM response</h3>
+          {currentRecord.judgment ? (
+            <>
+              <p className={`judgment-verdict ${currentRecord.judgment.verdict}`}>
+                {currentRecord.judgment.verdict.toUpperCase()}
+              </p>
+              <p>{currentRecord.judgment.reason}</p>
+              <p className="judgment-meta">
+                {currentRecord.judgment.model} ·{" "}
+                {currentRecord.judgment.created_at}
+              </p>
+            </>
+          ) : (
+            <p className="judgment-empty">No judged result yet.</p>
+          )}
+        </section>
 
         <fieldset>
           <legend>Verdict</legend>
