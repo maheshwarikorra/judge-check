@@ -1,0 +1,24 @@
+CREATE TABLE IF NOT EXISTS answers (
+  id INTEGER PRIMARY KEY AUTOINCREMENT,
+  question TEXT NOT NULL,
+  source_text TEXT NOT NULL,
+  chatbot_answer TEXT NOT NULL,
+  created_at TEXT NOT NULL DEFAULT CURRENT_TIMESTAMP
+);
+
+CREATE TABLE IF NOT EXISTS labels (
+  answer_id INTEGER PRIMARY KEY,
+  label TEXT NOT NULL CHECK (label IN ('pass', 'fail')),
+  reason TEXT NOT NULL,
+  created_at TEXT NOT NULL DEFAULT CURRENT_TIMESTAMP,
+  FOREIGN KEY (answer_id) REFERENCES answers(id) ON DELETE CASCADE
+);
+
+CREATE TABLE IF NOT EXISTS judgments (
+  answer_id INTEGER PRIMARY KEY,
+  verdict TEXT NOT NULL CHECK (verdict IN ('pass', 'fail')),
+  reason TEXT NOT NULL,
+  created_at TEXT NOT NULL DEFAULT CURRENT_TIMESTAMP,
+  FOREIGN KEY (answer_id) REFERENCES answers(id) ON DELETE CASCADE
+);
+
