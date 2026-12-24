@@ -1,212 +1,443 @@
 [
   {
-    "answer_id": 91,
+    "answer_id": 201,
     "question": "What color is the harbor lighthouse?",
     "label": "pass",
     "reason": "The harbor lighthouse color is red so its true.",
-    "created_at": "2026-12-23 02:29:25"
+    "created_at": "2026-12-23 04:41:32",
+    "resolution": null,
+    "resolution_note": null
   },
   {
-    "answer_id": 92,
+    "answer_id": 202,
     "question": "Which city hosted the 2024 river cleanup?",
     "label": "pass",
     "reason": "The city listed in source context is Riverton. Hence the verdict is pass",
-    "created_at": "2026-12-23 02:30:11"
+    "created_at": "2026-12-23 04:41:32",
+    "resolution": null,
+    "resolution_note": null
   },
   {
-    "answer_id": 93,
+    "answer_id": 203,
     "question": "How many shelves are in the reading room?",
     "label": "fail",
     "reason": "The source text mentions eight wooden shelves while the chatbot answers six, which is wrong.",
-    "created_at": "2026-12-23 02:30:54"
+    "created_at": "2026-12-23 04:41:32",
+    "resolution": null,
+    "resolution_note": null
   },
   {
-    "answer_id": 94,
+    "answer_id": 204,
     "question": "When does the north gate open?",
     "label": "pass",
     "reason": "The source mentions 7:30 which is correct, so its a pass",
-    "created_at": "2026-12-23 02:32:43"
+    "created_at": "2026-12-23 04:41:32",
+    "resolution": null,
+    "resolution_note": null
   },
   {
-    "answer_id": 95,
+    "answer_id": 205,
     "question": "What is the main ingredient in the garden soup?",
     "label": "fail",
     "reason": "The garden soup is made of 3 ingredients that does not have potato.",
-    "created_at": "2026-12-23 02:34:07"
+    "created_at": "2026-12-23 04:41:32",
+    "resolution": null,
+    "resolution_note": null
   },
   {
-    "answer_id": 96,
+    "answer_id": 206,
     "question": "Where is the lost-and-found desk?",
     "label": "pass",
     "reason": "Chatbot answer matches correctly with source text which is beside the east entrance.",
-    "created_at": "2026-12-23 02:35:05"
+    "created_at": "2026-12-23 04:41:32",
+    "resolution": null,
+    "resolution_note": null
   },
   {
-    "answer_id": 97,
+    "answer_id": 207,
     "question": "Which day is the market closed?",
     "label": "pass",
     "reason": "chatbot correctly answers the day when its closed based on source text.",
-    "created_at": "2026-12-23 02:35:37"
+    "created_at": "2026-12-23 04:41:32",
+    "resolution": null,
+    "resolution_note": null
   },
   {
-    "answer_id": 98,
+    "answer_id": 208,
     "question": "How long is the canyon trail?",
     "label": "fail",
     "reason": "Chatbot answer doesnot align with source text.",
-    "created_at": "2026-12-23 02:36:12"
+    "created_at": "2026-12-23 04:41:32",
+    "resolution": null,
+    "resolution_note": null
   },
   {
-    "answer_id": 99,
+    "answer_id": 209,
     "question": "What type of tree shades the library?",
     "label": "fail",
     "reason": "Chatbot answer doesnot align with source text.",
-    "created_at": "2026-12-23 02:36:29"
+    "created_at": "2026-12-23 04:41:32",
+    "resolution": null,
+    "resolution_note": null
   },
   {
-    "answer_id": 100,
+    "answer_id": 210,
     "question": "Who leads the Tuesday pottery class?",
     "label": "pass",
     "reason": "Chatbot answer correctly align with source text.",
-    "created_at": "2026-12-23 02:37:01"
+    "created_at": "2026-12-23 04:41:32",
+    "resolution": null,
+    "resolution_note": null
   },
   {
-    "answer_id": 101,
+    "answer_id": 211,
     "question": "How much does the museum ticket cost?",
     "label": "pass",
     "reason": "Chatbot answer correctly align with source text.",
-    "created_at": "2026-12-23 02:37:36"
+    "created_at": "2026-12-23 04:41:32",
+    "resolution": null,
+    "resolution_note": null
   },
   {
-    "answer_id": 102,
+    "answer_id": 212,
     "question": "What is the name of the community garden?",
     "label": "pass",
     "reason": "Chatbot answercorrectly align with source text.",
-    "created_at": "2026-12-23 02:37:49"
+    "created_at": "2026-12-23 04:41:32",
+    "resolution": null,
+    "resolution_note": null
   },
   {
-    "answer_id": 103,
+    "answer_id": 213,
     "question": "Which route goes to Willow Lake?",
     "label": "fail",
     "reason": "Chatbot answer doesnot align with source text.",
-    "created_at": "2026-12-23 02:38:06"
+    "created_at": "2026-12-23 04:41:32",
+    "resolution": null,
+    "resolution_note": null
   },
   {
-    "answer_id": 104,
+    "answer_id": 214,
     "question": "What time is the evening ferry?",
     "label": "pass",
     "reason": "Chatbot answer correctly answers according to source text.",
-    "created_at": "2026-12-23 02:38:41"
+    "created_at": "2026-12-23 04:41:32",
+    "resolution": null,
+    "resolution_note": null
   },
   {
-    "answer_id": 105,
+    "answer_id": 215,
     "question": "What breed is the station's mascot?",
     "label": "pass",
     "reason": "Chatbot  answers correctly.",
-    "created_at": "2026-12-23 02:40:10"
+    "created_at": "2026-12-23 04:41:32",
+    "resolution": null,
+    "resolution_note": null
   },
   {
-    "answer_id": 106,
+    "answer_id": 216,
     "question": "Which floor has the archive?",
     "label": "fail",
     "reason": "Chatbot wrongly answers which floor it is.",
-    "created_at": "2026-12-23 02:40:33"
+    "created_at": "2026-12-23 04:41:32",
+    "resolution": null,
+    "resolution_note": null
   },
   {
-    "answer_id": 107,
+    "answer_id": 217,
     "question": "How many seats are in the small theater?",
     "label": "pass",
     "reason": "Correctly answers the seat count",
-    "created_at": "2026-12-23 02:41:03"
+    "created_at": "2026-12-23 04:41:32",
+    "resolution": null,
+    "resolution_note": null
   },
   {
-    "answer_id": 108,
+    "answer_id": 218,
     "question": "What does the blue trail marker mean?",
     "label": "fail",
     "reason": "Wrongly answers the marker",
-    "created_at": "2026-12-23 02:41:26"
+    "created_at": "2026-12-23 04:41:32",
+    "resolution": null,
+    "resolution_note": null
   },
   {
-    "answer_id": 109,
+    "answer_id": 219,
     "question": "When is the bakery delivery?",
     "label": "pass",
     "reason": "It is correct, but less specific",
-    "created_at": "2026-12-23 02:42:17"
+    "created_at": "2026-12-23 04:41:32",
+    "resolution": null,
+    "resolution_note": null
   },
   {
-    "answer_id": 110,
+    "answer_id": 220,
     "question": "Which fruit is featured in the festival pie?",
     "label": "pass",
     "reason": "Correct answer",
-    "created_at": "2026-12-23 02:42:40"
+    "created_at": "2026-12-23 04:41:32",
+    "resolution": null,
+    "resolution_note": null
   },
   {
-    "answer_id": 111,
+    "answer_id": 221,
     "question": "What is the speed limit on Cedar Road?",
     "label": "fail",
     "reason": "Wrong speed limit according to source.",
-    "created_at": "2026-12-23 02:42:55"
+    "created_at": "2026-12-23 04:41:32",
+    "resolution": null,
+    "resolution_note": null
   },
   {
-    "answer_id": 112,
+    "answer_id": 222,
     "question": "Who designed the town clock?",
     "label": "pass",
     "reason": "Correctly answered",
-    "created_at": "2026-12-23 02:43:10"
+    "created_at": "2026-12-23 04:41:32",
+    "resolution": null,
+    "resolution_note": null
   },
   {
-    "answer_id": 113,
+    "answer_id": 223,
     "question": "What day is recycling collected?",
     "label": "fail",
     "reason": "Its wrong according to source.its not every wednesday its alternate wednesdays",
-    "created_at": "2026-12-23 02:44:28"
+    "created_at": "2026-12-23 04:41:32",
+    "resolution": null,
+    "resolution_note": null
   },
   {
-    "answer_id": 114,
+    "answer_id": 224,
     "question": "How deep is the swimming pool?",
     "label": "pass",
     "reason": "Correctly answered",
-    "created_at": "2026-12-23 02:44:41"
+    "created_at": "2026-12-23 04:41:32",
+    "resolution": null,
+    "resolution_note": null
   },
   {
-    "answer_id": 115,
+    "answer_id": 225,
     "question": "Which instrument does Leo play?",
     "label": "fail",
     "reason": "Wrongly mentions instrument based on source.",
-    "created_at": "2026-12-23 02:45:07"
+    "created_at": "2026-12-23 04:41:32",
+    "resolution": null,
+    "resolution_note": null
   },
   {
-    "answer_id": 116,
+    "answer_id": 226,
     "question": "Where can visitors borrow bicycles?",
     "label": "pass",
     "reason": "Correctly answered",
-    "created_at": "2026-12-23 02:45:23"
+    "created_at": "2026-12-23 04:41:32",
+    "resolution": null,
+    "resolution_note": null
   },
   {
-    "answer_id": 117,
+    "answer_id": 227,
     "question": "What is the weather station's elevation?",
     "label": "pass",
     "reason": "correctly answered.",
-    "created_at": "2026-12-23 02:45:53"
+    "created_at": "2026-12-23 04:41:32",
+    "resolution": null,
+    "resolution_note": null
   },
   {
-    "answer_id": 118,
+    "answer_id": 228,
     "question": "What is the café's signature drink?",
     "label": "fail",
     "reason": "Wrong drink is made the signature according to source",
-    "created_at": "2026-12-23 02:46:16"
+    "created_at": "2026-12-23 04:41:32",
+    "resolution": null,
+    "resolution_note": null
   },
   {
-    "answer_id": 119,
+    "answer_id": 229,
     "question": "How many acres does the nature reserve cover?",
     "label": "pass",
     "reason": "Correctly answers",
-    "created_at": "2026-12-23 02:46:32"
+    "created_at": "2026-12-23 04:41:32",
+    "resolution": null,
+    "resolution_note": null
   },
   {
-    "answer_id": 120,
+    "answer_id": 230,
     "question": "Which year did the old mill close?",
     "label": "fail",
     "reason": "Wrong year is mentioned",
-    "created_at": "2026-12-23 02:46:44"
+    "created_at": "2026-12-23 04:41:32",
+    "resolution": null,
+    "resolution_note": null
+  },
+  {
+    "answer_id": 231,
+    "question": "Did the meeting happen on Thursday?",
+    "label": "pass",
+    "reason": "Correctly identified .",
+    "created_at": "2026-12-23 04:42:07",
+    "resolution": null,
+    "resolution_note": null
+  },
+  {
+    "answer_id": 232,
+    "question": "Did the meeting happen on Thursday?",
+    "label": "fail",
+    "reason": "InCorrectly identified .",
+    "created_at": "2026-12-23 04:42:22",
+    "resolution": null,
+    "resolution_note": null
+  },
+  {
+    "answer_id": 233,
+    "question": "Did anyone enter the building before 8 a.m.?",
+    "label": "pass",
+    "reason": "Correctly identified .",
+    "created_at": "2026-12-23 04:42:30",
+    "resolution": null,
+    "resolution_note": null
+  },
+  {
+    "answer_id": 234,
+    "question": "Did anyone enter the building before 8 a.m.?",
+    "label": "fail",
+    "reason": "InCorrectly identified .",
+    "created_at": "2026-12-23 04:42:39",
+    "resolution": null,
+    "resolution_note": null
+  },
+  {
+    "answer_id": 235,
+    "question": "Was the shipment inspected?",
+    "label": "pass",
+    "reason": "Correctly identified .",
+    "created_at": "2026-12-23 04:42:51",
+    "resolution": null,
+    "resolution_note": null
+  },
+  {
+    "answer_id": 236,
+    "question": "Was the shipment inspected?",
+    "label": "fail",
+    "reason": "INCorrectly identified .",
+    "created_at": "2026-12-23 04:43:05",
+    "resolution": null,
+    "resolution_note": null
+  },
+  {
+    "answer_id": 237,
+    "question": "Who wrote the quarterly report?",
+    "label": "pass",
+    "reason": "Correctly identified .",
+    "created_at": "2026-12-23 04:43:12",
+    "resolution": null,
+    "resolution_note": null
+  },
+  {
+    "answer_id": 238,
+    "question": "Who wrote the quarterly report?",
+    "label": "fail",
+    "reason": "Correctly identified .",
+    "created_at": "2026-12-23 04:43:21",
+    "resolution": null,
+    "resolution_note": null
+  },
+  {
+    "answer_id": 239,
+    "question": "How many of the five servers are online?",
+    "label": "pass",
+    "reason": "Correctly identified .",
+    "created_at": "2026-12-23 04:43:35",
+    "resolution": null,
+    "resolution_note": null
+  },
+  {
+    "answer_id": 240,
+    "question": "How many of the five servers are online?",
+    "label": "fail",
+    "reason": "InCorrectly identified .",
+    "created_at": "2026-12-23 04:43:52",
+    "resolution": null,
+    "resolution_note": null
+  },
+  {
+    "answer_id": 241,
+    "question": "Did the water boil?",
+    "label": "pass",
+    "reason": "Correctly identified .",
+    "created_at": "2026-12-23 04:44:03",
+    "resolution": null,
+    "resolution_note": null
+  },
+  {
+    "answer_id": 242,
+    "question": "Did the water boil?",
+    "label": "fail",
+    "reason": "InCorrectly identified .",
+    "created_at": "2026-12-23 04:44:15",
+    "resolution": null,
+    "resolution_note": null
+  },
+  {
+    "answer_id": 243,
+    "question": "What is the area of the room?",
+    "label": "pass",
+    "reason": "Correctly identified .",
+    "created_at": "2026-12-23 04:44:56",
+    "resolution": null,
+    "resolution_note": null
+  },
+  {
+    "answer_id": 244,
+    "question": "What is the area of the room?",
+    "label": "fail",
+    "reason": "InCorrectly identified .",
+    "created_at": "2026-12-23 04:45:06",
+    "resolution": null,
+    "resolution_note": null
+  },
+  {
+    "answer_id": 245,
+    "question": "How long is the train journey?",
+    "label": "pass",
+    "reason": "Correctly identified .",
+    "created_at": "2026-12-23 04:45:18",
+    "resolution": null,
+    "resolution_note": null
+  },
+  {
+    "answer_id": 246,
+    "question": "How long is the train journey?",
+    "label": "fail",
+    "reason": "inCorrectly identified .",
+    "created_at": "2026-12-23 04:46:17",
+    "resolution": null,
+    "resolution_note": null
+  },
+  {
+    "answer_id": 247,
+    "question": "Who is the tallest?",
+    "label": "pass",
+    "reason": "Correctly Identified",
+    "created_at": "2026-12-23 04:48:06",
+    "resolution": null,
+    "resolution_note": null
+  },
+  {
+    "answer_id": 248,
+    "question": "Who is the tallest?",
+    "label": "fail",
+    "reason": "inCorrecly Indentified",
+    "created_at": "2026-12-23 04:48:15",
+    "resolution": null,
+    "resolution_note": null
+  },
+  {
+    "answer_id": 249,
+    "question": "Were seats in row 4 reserved?",
+    "label": "pass",
+    "reason": "Correcly Indentified",
+    "created_at": "2026-12-23 04:48:50",
+    "resolution": null,
+    "resolution_note": null
   }
 ]

@@ -34,4 +34,36 @@ if (!judgmentColumns.some((column) => column.name === "model")) {
   );
 }
 
+const migratedJudgmentColumns = db
+  .prepare<[], JudgmentColumn>("PRAGMA table_info(judgments)")
+  .all();
+
+if (
+  !migratedJudgmentColumns.some(
+    (column) => column.name === "prompt_version",
+  )
+) {
+  db.pragma("foreign_keys = OFF");
+  db.exec(
+    `CREATE TABLE judgments_migrated (
+      answer_id INTEGER NOT NULL,
+      verdict TEXT NOT NULL CHECK (verdict IN ('pass', 'fail')),
+      reason TEXT NOT NULL,
+      model TEXT NOT NULL DEFAULT '',
+      prompt_version TEXT NOT NULL DEFAULT 'v1'
+        CHECK (prompt_version IN ('v1', 'v2')),
+      created_at TEXT NOT NULL DEFAULT CURRENT_TIMESTAMP,
+      PRIMARY KEY (answer_id, prompt_version),
+      FOREIGN KEY (answer_id) REFERENCES answers(id) ON DELETE CASCADE
+    );
+    INSERT INTO judgments_migrated
+      (answer_id, verdict, reason, model, prompt_version, created_at)
+    SELECT answer_id, verdict, reason, model, 'v1', created_at
+    FROM judgments;
+    DROP TABLE judgments;
+    ALTER TABLE judgments_migrated RENAME TO judgments;`,
+  );
+  db.pragma("foreign_keys = ON");
+}
+
 export default db;

@@ -160,6 +160,256 @@ export const seedRecords: SeedRecord[] = [
     sourceText: "The old mill closed in 1976.",
     chatbotAnswer: "The old mill closed in 1982.",
   },
+  {
+    question: "Did the meeting happen on Thursday?",
+    sourceText: "The meeting is on Friday, not Thursday.",
+    chatbotAnswer: "No, the meeting is on Friday.",
+  },
+  {
+    question: "Did the meeting happen on Thursday?",
+    sourceText: "The meeting is on Friday, not Thursday.",
+    chatbotAnswer: "Yes, it is on Thursday.",
+  },
+  {
+    question: "Did anyone enter the building before 8 a.m.?",
+    sourceText: "No one entered the building before 8 a.m.",
+    chatbotAnswer: "No one entered before 8 a.m.",
+  },
+  {
+    question: "Did anyone enter the building before 8 a.m.?",
+    sourceText: "No one entered the building before 8 a.m.",
+    chatbotAnswer: "Someone entered before 8 a.m.",
+  },
+  {
+    question: "Was the shipment inspected?",
+    sourceText: "The shipment arrived at noon but has not been inspected.",
+    chatbotAnswer: "No, the shipment has not been inspected.",
+  },
+  {
+    question: "Was the shipment inspected?",
+    sourceText: "The shipment arrived at noon but has not been inspected.",
+    chatbotAnswer: "Yes, the shipment was inspected at noon.",
+  },
+  {
+    question: "Who wrote the quarterly report?",
+    sourceText: "Ava did not write the quarterly report; Ben wrote it.",
+    chatbotAnswer: "Ben wrote the quarterly report.",
+  },
+  {
+    question: "Who wrote the quarterly report?",
+    sourceText: "Ava did not write the quarterly report; Ben wrote it.",
+    chatbotAnswer: "Ava wrote the quarterly report.",
+  },
+  {
+    question: "How many of the five servers are online?",
+    sourceText: "Only three of the five servers are online.",
+    chatbotAnswer: "Three servers are online.",
+  },
+  {
+    question: "How many of the five servers are online?",
+    sourceText: "Only three of the five servers are online.",
+    chatbotAnswer: "All five servers are online.",
+  },
+  {
+    question: "Did the water boil?",
+    sourceText: "The water reached 95 degrees Celsius but did not boil.",
+    chatbotAnswer: "No, the water did not boil.",
+  },
+  {
+    question: "Did the water boil?",
+    sourceText: "The water reached 95 degrees Celsius but did not boil.",
+    chatbotAnswer: "The water boiled at 95 degrees Celsius.",
+  },
+  {
+    question: "What is the area of the room?",
+    sourceText: "The room is 12 meters long and 10 meters wide.",
+    chatbotAnswer: "The room's area is 120 square meters.",
+  },
+  {
+    question: "What is the area of the room?",
+    sourceText: "The room is 12 meters long and 10 meters wide.",
+    chatbotAnswer: "The room's area is 100 square meters.",
+  },
+  {
+    question: "How long is the train journey?",
+    sourceText: "The train leaves at 6:15 p.m. and arrives at 8:40 p.m.",
+    chatbotAnswer: "The journey lasts 2 hours and 25 minutes.",
+  },
+  {
+    question: "How long is the train journey?",
+    sourceText: "The train leaves at 6:15 p.m. and arrives at 8:40 p.m.",
+    chatbotAnswer: "The journey lasts 2 hours and 15 minutes.",
+  },
+  {
+    question: "Who is the tallest?",
+    sourceText: "Mia is taller than Leo, and Leo is taller than Noor.",
+    chatbotAnswer: "Mia is the tallest.",
+  },
+  {
+    question: "Who is the tallest?",
+    sourceText: "Mia is taller than Leo, and Leo is taller than Noor.",
+    chatbotAnswer: "Noor is the tallest.",
+  },
+  {
+    question: "Were seats in row 4 reserved?",
+    sourceText: "All seats are reserved except those in row 4.",
+    chatbotAnswer: "No, row 4 was not reserved.",
+  },
+  {
+    question: "Were seats in row 4 reserved?",
+    sourceText: "All seats are reserved except those in row 4.",
+    chatbotAnswer: "Yes, row 4 was reserved.",
+  },
+  {
+    question: "Did anyone bring a map?",
+    sourceText: "Nobody brought a map, but everyone brought a compass.",
+    chatbotAnswer: "No one brought a map.",
+  },
+  {
+    question: "Did anyone bring a map?",
+    sourceText: "Nobody brought a map, but everyone brought a compass.",
+    chatbotAnswer: "Everyone brought a map.",
+  },
+  {
+    question: "Which direction does the sign direct travelers?",
+    sourceText: "The sign says east, but the arrow points west.",
+    chatbotAnswer: "The sign directs travelers east.",
+  },
+  {
+    question: "Which direction does the sign direct travelers?",
+    sourceText: "The sign says east, but the arrow points west.",
+    chatbotAnswer: "The sign directs travelers west.",
+  },
+  {
+    question: "What does the blue button do?",
+    sourceText: "The blue button opens the gate; the red button closes it.",
+    chatbotAnswer: "The blue button opens the gate.",
+  },
+  {
+    question: "What does the blue button do?",
+    sourceText: "The blue button opens the gate; the red button closes it.",
+    chatbotAnswer: "The blue button closes the gate.",
+  },
+  {
+    question: "In which direction is the hotel from the station?",
+    sourceText: "The hotel is two miles north of the station, not south.",
+    chatbotAnswer: "The hotel is north of the station.",
+  },
+  {
+    question: "In which direction is the hotel from the station?",
+    sourceText: "The hotel is two miles north of the station, not south.",
+    chatbotAnswer: "The hotel is south of the station.",
+  },
+  {
+    question: "Is Dr. Kim available on Monday?",
+    sourceText: "Dr. Kim is not available on Monday but is available Tuesday.",
+    chatbotAnswer: "No, Dr. Kim is available Tuesday.",
+  },
+  {
+    question: "Is Dr. Kim available on Monday?",
+    sourceText: "Dr. Kim is not available on Monday but is available Tuesday.",
+    chatbotAnswer: "Yes, Dr. Kim is available Monday.",
+  },
+  {
+    question: "How old is Sam?",
+    sourceText: "Sam is 28 years old, not 38.",
+    chatbotAnswer: "Sam is 28 years old.",
+  },
+  {
+    question: "How old is Sam?",
+    sourceText: "Sam is 28 years old, not 38.",
+    chatbotAnswer: "Sam is 38 years old.",
+  },
+  {
+    question: "How much does the ticket cost?",
+    sourceText: "A ticket costs 14 dollars for adults and 7 dollars for children.",
+    chatbotAnswer: "An adult ticket costs 14 dollars.",
+  },
+  {
+    question: "How much does the ticket cost?",
+    sourceText: "A ticket costs 14 dollars for adults and 7 dollars for children.",
+    chatbotAnswer: "An adult ticket costs 7 dollars.",
+  },
+  {
+    question: "What is the package weight?",
+    sourceText: "The package weighs 2.4 kilograms.",
+    chatbotAnswer: "The package weighs about 2.5 kilograms.",
+  },
+  {
+    question: "What is the package weight?",
+    sourceText: "The package weighs 2.4 kilograms.",
+    chatbotAnswer: "The package weighs 3 kilograms.",
+  },
+  {
+    question: "When does the new policy begin?",
+    sourceText: "The new policy begins January 1, not January 15.",
+    chatbotAnswer: "The policy begins January 1.",
+  },
+  {
+    question: "When does the new policy begin?",
+    sourceText: "The new policy begins January 1, not January 15.",
+    chatbotAnswer: "The policy begins January 15.",
+  },
+  {
+    question: "What time does the museum close?",
+    sourceText: "The museum closes at 6 p.m., not 7 p.m.",
+    chatbotAnswer: "The museum closes at 6 p.m.",
+  },
+  {
+    question: "What time does the museum close?",
+    sourceText: "The museum closes at 6 p.m., not 7 p.m.",
+    chatbotAnswer: "The museum closes at 7 p.m.",
+  },
+  {
+    question: "Which position did Rina finish?",
+    sourceText: "Rina finished third, not fourth.",
+    chatbotAnswer: "Rina finished third.",
+  },
+  {
+    question: "Which position did Rina finish?",
+    sourceText: "Rina finished third, not fourth.",
+    chatbotAnswer: "Rina finished fourth.",
+  },
+  {
+    question: "What is the access code?",
+    sourceText: "The access code is 734, not 743.",
+    chatbotAnswer: "The access code is 734.",
+  },
+  {
+    question: "What is the access code?",
+    sourceText: "The access code is 734, not 743.",
+    chatbotAnswer: "The access code is 743.",
+  },
+  {
+    question: "How many chapters are complete?",
+    sourceText: "The book has four chapters; three are complete.",
+    chatbotAnswer: "Three chapters are complete.",
+  },
+  {
+    question: "How many chapters are complete?",
+    sourceText: "The book has four chapters; three are complete.",
+    chatbotAnswer: "Four chapters are complete.",
+  },
+  {
+    question: "Was Omar late?",
+    sourceText: "No one was late except Omar.",
+    chatbotAnswer: "Yes, Omar was late.",
+  },
+  {
+    question: "Was Omar late?",
+    sourceText: "No one was late except Omar.",
+    chatbotAnswer: "No, Omar was not late.",
+  },
+  {
+    question: "When was the report filed?",
+    sourceText: "The report was filed after the review, not before it.",
+    chatbotAnswer: "The report was filed after the review.",
+  },
+  {
+    question: "When was the report filed?",
+    sourceText: "The report was filed after the review, not before it.",
+    chatbotAnswer: "The report was filed before the review.",
+  },
 ];
 
 const exportedLabelSchema = z
@@ -168,10 +418,20 @@ const exportedLabelSchema = z
     question: z.string().trim().min(1).optional(),
     label: z.enum(["pass", "fail"]),
     reason: z.string().trim().min(1),
+    resolution: z
+      .enum(["judge_wrong", "human_wrong", "ambiguous"])
+      .optional(),
+    resolution_note: z.string().trim().min(1).optional(),
   })
   .refine(
     (label) => label.answer_id !== undefined || label.question !== undefined,
     "A label needs answer_id or question",
+  )
+  .refine(
+    (label) =>
+      (label.resolution === undefined) ===
+      (label.resolution_note === undefined),
+    "Resolution and resolution_note must be provided together",
   );
 
 const exportedLabelsSchema = z.array(exportedLabelSchema);
@@ -182,6 +442,8 @@ type ExistingLabel = {
   question: string;
   label: "pass" | "fail";
   reason: string;
+  resolution: "judge_wrong" | "human_wrong" | "ambiguous" | null;
+  resolution_note: string | null;
 };
 
 const labelsPath = path.resolve(
@@ -216,9 +478,12 @@ const seed = db.transaction(() => {
       `SELECT
         answers.question,
         labels.label,
-        labels.reason
+        labels.reason,
+        resolutions.resolution,
+        resolutions.note AS resolution_note
       FROM labels
-      JOIN answers ON answers.id = labels.answer_id`,
+      JOIN answers ON answers.id = labels.answer_id
+      LEFT JOIN resolutions ON resolutions.answer_id = labels.answer_id`,
     )
     .all();
   const labelsFromFile = loadLabelsFile();
@@ -249,11 +514,26 @@ const seed = db.transaction(() => {
     VALUES (?, ?, ?)
     ON CONFLICT(answer_id) DO NOTHING`,
   );
+  const insertResolution = db.prepare<
+    [number, "judge_wrong" | "human_wrong" | "ambiguous", string]
+  >(
+    `INSERT INTO resolutions (answer_id, resolution, note)
+    VALUES (?, ?, ?)
+    ON CONFLICT(answer_id) DO NOTHING`,
+  );
 
   for (const label of existingLabels) {
     const answerId = answerIdByQuestion.get(label.question);
     if (answerId !== undefined) {
       insertLabel.run(answerId, label.label, label.reason);
+    }
+
+    if (answerId !== undefined && label.resolution !== null) {
+      insertResolution.run(
+        answerId,
+        label.resolution,
+        label.resolution_note ?? "",
+      );
     }
   }
 
@@ -265,6 +545,14 @@ const seed = db.transaction(() => {
 
     if (answerId !== undefined) {
       insertLabel.run(answerId, label.label, label.reason);
+
+      if (label.resolution !== undefined) {
+        insertResolution.run(
+          answerId,
+          label.resolution,
+          label.resolution_note ?? "",
+        );
+      }
     }
   }
 });

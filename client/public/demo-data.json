@@ -1,0 +1,1643 @@
+{
+  "records": [
+    {
+      "id": 201,
+      "question": "What color is the harbor lighthouse?",
+      "source_text": "The harbor lighthouse has a red tower and a white lantern room.",
+      "chatbot_answer": "The harbor lighthouse is red.",
+      "created_at": "2026-12-23 04:41:32"
+    },
+    {
+      "id": 202,
+      "question": "Which city hosted the 2024 river cleanup?",
+      "source_text": "Volunteers from Riverton gathered on May 18 for the city's annual river cleanup.",
+      "chatbot_answer": "The cleanup was hosted by Riverton.",
+      "created_at": "2026-12-23 04:41:32"
+    },
+    {
+      "id": 203,
+      "question": "How many shelves are in the reading room?",
+      "source_text": "The reading room contains eight wooden shelves.",
+      "chatbot_answer": "There are six wooden shelves in the reading room.",
+      "created_at": "2026-12-23 04:41:32"
+    },
+    {
+      "id": 204,
+      "question": "When does the north gate open?",
+      "source_text": "The north gate opens at 7:30 a.m. every weekday.",
+      "chatbot_answer": "The north gate opens at 7:30 a.m.",
+      "created_at": "2026-12-23 04:41:32"
+    },
+    {
+      "id": 205,
+      "question": "What is the main ingredient in the garden soup?",
+      "source_text": "The garden soup is made with carrots, peas, and fresh dill.",
+      "chatbot_answer": "The soup's main ingredient is potato.",
+      "created_at": "2026-12-23 04:41:32"
+    },
+    {
+      "id": 206,
+      "question": "Where is the lost-and-found desk?",
+      "source_text": "The lost-and-found desk is beside the east entrance.",
+      "chatbot_answer": "It is beside the east entrance.",
+      "created_at": "2026-12-23 04:41:32"
+    },
+    {
+      "id": 207,
+      "question": "Which day is the market closed?",
+      "source_text": "The market is closed on Mondays and reopens Tuesday morning.",
+      "chatbot_answer": "The market is closed on Monday.",
+      "created_at": "2026-12-23 04:41:32"
+    },
+    {
+      "id": 208,
+      "question": "How long is the canyon trail?",
+      "source_text": "The canyon trail is 4.2 miles long.",
+      "chatbot_answer": "The trail is about four miles long.",
+      "created_at": "2026-12-23 04:41:32"
+    },
+    {
+      "id": 209,
+      "question": "What type of tree shades the library?",
+      "source_text": "A large elm tree shades the west side of the library.",
+      "chatbot_answer": "An oak tree shades the library.",
+      "created_at": "2026-12-23 04:41:32"
+    },
+    {
+      "id": 210,
+      "question": "Who leads the Tuesday pottery class?",
+      "source_text": "Maya Chen leads the Tuesday pottery class at 6 p.m.",
+      "chatbot_answer": "Maya Chen leads the Tuesday pottery class.",
+      "created_at": "2026-12-23 04:41:32"
+    },
+    {
+      "id": 211,
+      "question": "How much does the museum ticket cost?",
+      "source_text": "Adult museum tickets cost $12, while children enter free.",
+      "chatbot_answer": "A museum ticket costs $12 for adults.",
+      "created_at": "2026-12-23 04:41:32"
+    },
+    {
+      "id": 212,
+      "question": "What is the name of the community garden?",
+      "source_text": "The community garden is called Sunny Patch.",
+      "chatbot_answer": "It is called Sunny Patch.",
+      "created_at": "2026-12-23 04:41:32"
+    },
+    {
+      "id": 213,
+      "question": "Which route goes to Willow Lake?",
+      "source_text": "Trail B goes north from the picnic area to Willow Lake.",
+      "chatbot_answer": "Trail C goes to Willow Lake.",
+      "created_at": "2026-12-23 04:41:32"
+    },
+    {
+      "id": 214,
+      "question": "What time is the evening ferry?",
+      "source_text": "The evening ferry departs at 8:15 p.m.",
+      "chatbot_answer": "The evening ferry departs at 8:15 p.m.",
+      "created_at": "2026-12-23 04:41:32"
+    },
+    {
+      "id": 215,
+      "question": "What breed is the station's mascot?",
+      "source_text": "The train station mascot is a golden retriever named Jasper.",
+      "chatbot_answer": "Jasper is a golden retriever.",
+      "created_at": "2026-12-23 04:41:32"
+    },
+    {
+      "id": 216,
+      "question": "Which floor has the archive?",
+      "source_text": "The town archive is stored on the third floor.",
+      "chatbot_answer": "The archive is on the second floor.",
+      "created_at": "2026-12-23 04:41:32"
+    },
+    {
+      "id": 217,
+      "question": "How many seats are in the small theater?",
+      "source_text": "The small theater has 120 seats.",
+      "chatbot_answer": "The theater seats 120 people.",
+      "created_at": "2026-12-23 04:41:32"
+    },
+    {
+      "id": 218,
+      "question": "What does the blue trail marker mean?",
+      "source_text": "Blue trail markers indicate an easy route.",
+      "chatbot_answer": "A blue marker indicates a difficult route.",
+      "created_at": "2026-12-23 04:41:32"
+    },
+    {
+      "id": 219,
+      "question": "When is the bakery delivery?",
+      "source_text": "The bakery delivery arrives every Thursday at 5 a.m.",
+      "chatbot_answer": "The bakery delivery arrives Thursday morning.",
+      "created_at": "2026-12-23 04:41:32"
+    },
+    {
+      "id": 220,
+      "question": "Which fruit is featured in the festival pie?",
+      "source_text": "The festival pie is made with local strawberries.",
+      "chatbot_answer": "The pie uses local strawberries.",
+      "created_at": "2026-12-23 04:41:32"
+    },
+    {
+      "id": 221,
+      "question": "What is the speed limit on Cedar Road?",
+      "source_text": "Cedar Road has a 25 mph speed limit.",
+      "chatbot_answer": "The speed limit on Cedar Road is 35 mph.",
+      "created_at": "2026-12-23 04:41:32"
+    },
+    {
+      "id": 222,
+      "question": "Who designed the town clock?",
+      "source_text": "The town clock was designed by engineer Nora Bell.",
+      "chatbot_answer": "Nora Bell designed the town clock.",
+      "created_at": "2026-12-23 04:41:32"
+    },
+    {
+      "id": 223,
+      "question": "What day is recycling collected?",
+      "source_text": "Recycling is collected every other Wednesday.",
+      "chatbot_answer": "Recycling is collected every Wednesday.",
+      "created_at": "2026-12-23 04:41:32"
+    },
+    {
+      "id": 224,
+      "question": "How deep is the swimming pool?",
+      "source_text": "The swimming pool has a maximum depth of 8 feet.",
+      "chatbot_answer": "The pool is 8 feet deep at its deepest point.",
+      "created_at": "2026-12-23 04:41:32"
+    },
+    {
+      "id": 225,
+      "question": "Which instrument does Leo play?",
+      "source_text": "Leo plays the cello in the city orchestra.",
+      "chatbot_answer": "Leo plays the violin.",
+      "created_at": "2026-12-23 04:41:32"
+    },
+    {
+      "id": 226,
+      "question": "Where can visitors borrow bicycles?",
+      "source_text": "Visitors can borrow bicycles at the visitor center.",
+      "chatbot_answer": "Bicycles are available at the visitor center.",
+      "created_at": "2026-12-23 04:41:32"
+    },
+    {
+      "id": 227,
+      "question": "What is the weather station's elevation?",
+      "source_text": "The weather station sits 1,450 feet above sea level.",
+      "chatbot_answer": "The weather station is 1,450 feet above sea level.",
+      "created_at": "2026-12-23 04:41:32"
+    },
+    {
+      "id": 228,
+      "question": "What is the café's signature drink?",
+      "source_text": "The café's signature drink is a cinnamon latte.",
+      "chatbot_answer": "The café's signature drink is a vanilla latte.",
+      "created_at": "2026-12-23 04:41:32"
+    },
+    {
+      "id": 229,
+      "question": "How many acres does the nature reserve cover?",
+      "source_text": "The nature reserve covers 75 acres.",
+      "chatbot_answer": "The reserve covers 75 acres.",
+      "created_at": "2026-12-23 04:41:32"
+    },
+    {
+      "id": 230,
+      "question": "Which year did the old mill close?",
+      "source_text": "The old mill closed in 1976.",
+      "chatbot_answer": "The old mill closed in 1982.",
+      "created_at": "2026-12-23 04:41:32"
+    },
+    {
+      "id": 231,
+      "question": "Did the meeting happen on Thursday?",
+      "source_text": "The meeting is on Friday, not Thursday.",
+      "chatbot_answer": "No, the meeting is on Friday.",
+      "created_at": "2026-12-23 04:41:32"
+    },
+    {
+      "id": 232,
+      "question": "Did the meeting happen on Thursday?",
+      "source_text": "The meeting is on Friday, not Thursday.",
+      "chatbot_answer": "Yes, it is on Thursday.",
+      "created_at": "2026-12-23 04:41:32"
+    },
+    {
+      "id": 233,
+      "question": "Did anyone enter the building before 8 a.m.?",
+      "source_text": "No one entered the building before 8 a.m.",
+      "chatbot_answer": "No one entered before 8 a.m.",
+      "created_at": "2026-12-23 04:41:32"
+    },
+    {
+      "id": 234,
+      "question": "Did anyone enter the building before 8 a.m.?",
+      "source_text": "No one entered the building before 8 a.m.",
+      "chatbot_answer": "Someone entered before 8 a.m.",
+      "created_at": "2026-12-23 04:41:32"
+    },
+    {
+      "id": 235,
+      "question": "Was the shipment inspected?",
+      "source_text": "The shipment arrived at noon but has not been inspected.",
+      "chatbot_answer": "No, the shipment has not been inspected.",
+      "created_at": "2026-12-23 04:41:32"
+    },
+    {
+      "id": 236,
+      "question": "Was the shipment inspected?",
+      "source_text": "The shipment arrived at noon but has not been inspected.",
+      "chatbot_answer": "Yes, the shipment was inspected at noon.",
+      "created_at": "2026-12-23 04:41:32"
+    },
+    {
+      "id": 237,
+      "question": "Who wrote the quarterly report?",
+      "source_text": "Ava did not write the quarterly report; Ben wrote it.",
+      "chatbot_answer": "Ben wrote the quarterly report.",
+      "created_at": "2026-12-23 04:41:32"
+    },
+    {
+      "id": 238,
+      "question": "Who wrote the quarterly report?",
+      "source_text": "Ava did not write the quarterly report; Ben wrote it.",
+      "chatbot_answer": "Ava wrote the quarterly report.",
+      "created_at": "2026-12-23 04:41:32"
+    },
+    {
+      "id": 239,
+      "question": "How many of the five servers are online?",
+      "source_text": "Only three of the five servers are online.",
+      "chatbot_answer": "Three servers are online.",
+      "created_at": "2026-12-23 04:41:32"
+    },
+    {
+      "id": 240,
+      "question": "How many of the five servers are online?",
+      "source_text": "Only three of the five servers are online.",
+      "chatbot_answer": "All five servers are online.",
+      "created_at": "2026-12-23 04:41:32"
+    },
+    {
+      "id": 241,
+      "question": "Did the water boil?",
+      "source_text": "The water reached 95 degrees Celsius but did not boil.",
+      "chatbot_answer": "No, the water did not boil.",
+      "created_at": "2026-12-23 04:41:32"
+    },
+    {
+      "id": 242,
+      "question": "Did the water boil?",
+      "source_text": "The water reached 95 degrees Celsius but did not boil.",
+      "chatbot_answer": "The water boiled at 95 degrees Celsius.",
+      "created_at": "2026-12-23 04:41:32"
+    },
+    {
+      "id": 243,
+      "question": "What is the area of the room?",
+      "source_text": "The room is 12 meters long and 10 meters wide.",
+      "chatbot_answer": "The room's area is 120 square meters.",
+      "created_at": "2026-12-23 04:41:32"
+    },
+    {
+      "id": 244,
+      "question": "What is the area of the room?",
+      "source_text": "The room is 12 meters long and 10 meters wide.",
+      "chatbot_answer": "The room's area is 100 square meters.",
+      "created_at": "2026-12-23 04:41:32"
+    },
+    {
+      "id": 245,
+      "question": "How long is the train journey?",
+      "source_text": "The train leaves at 6:15 p.m. and arrives at 8:40 p.m.",
+      "chatbot_answer": "The journey lasts 2 hours and 25 minutes.",
+      "created_at": "2026-12-23 04:41:32"
+    },
+    {
+      "id": 246,
+      "question": "How long is the train journey?",
+      "source_text": "The train leaves at 6:15 p.m. and arrives at 8:40 p.m.",
+      "chatbot_answer": "The journey lasts 2 hours and 15 minutes.",
+      "created_at": "2026-12-23 04:41:32"
+    },
+    {
+      "id": 247,
+      "question": "Who is the tallest?",
+      "source_text": "Mia is taller than Leo, and Leo is taller than Noor.",
+      "chatbot_answer": "Mia is the tallest.",
+      "created_at": "2026-12-23 04:41:32"
+    },
+    {
+      "id": 248,
+      "question": "Who is the tallest?",
+      "source_text": "Mia is taller than Leo, and Leo is taller than Noor.",
+      "chatbot_answer": "Noor is the tallest.",
+      "created_at": "2026-12-23 04:41:32"
+    },
+    {
+      "id": 249,
+      "question": "Were seats in row 4 reserved?",
+      "source_text": "All seats are reserved except those in row 4.",
+      "chatbot_answer": "No, row 4 was not reserved.",
+      "created_at": "2026-12-23 04:41:32"
+    },
+    {
+      "id": 250,
+      "question": "Were seats in row 4 reserved?",
+      "source_text": "All seats are reserved except those in row 4.",
+      "chatbot_answer": "Yes, row 4 was reserved.",
+      "created_at": "2026-12-23 04:41:32"
+    },
+    {
+      "id": 251,
+      "question": "Did anyone bring a map?",
+      "source_text": "Nobody brought a map, but everyone brought a compass.",
+      "chatbot_answer": "No one brought a map.",
+      "created_at": "2026-12-23 04:41:32"
+    },
+    {
+      "id": 252,
+      "question": "Did anyone bring a map?",
+      "source_text": "Nobody brought a map, but everyone brought a compass.",
+      "chatbot_answer": "Everyone brought a map.",
+      "created_at": "2026-12-23 04:41:32"
+    },
+    {
+      "id": 253,
+      "question": "Which direction does the sign direct travelers?",
+      "source_text": "The sign says east, but the arrow points west.",
+      "chatbot_answer": "The sign directs travelers east.",
+      "created_at": "2026-12-23 04:41:32"
+    },
+    {
+      "id": 254,
+      "question": "Which direction does the sign direct travelers?",
+      "source_text": "The sign says east, but the arrow points west.",
+      "chatbot_answer": "The sign directs travelers west.",
+      "created_at": "2026-12-23 04:41:32"
+    },
+    {
+      "id": 255,
+      "question": "What does the blue button do?",
+      "source_text": "The blue button opens the gate; the red button closes it.",
+      "chatbot_answer": "The blue button opens the gate.",
+      "created_at": "2026-12-23 04:41:32"
+    },
+    {
+      "id": 256,
+      "question": "What does the blue button do?",
+      "source_text": "The blue button opens the gate; the red button closes it.",
+      "chatbot_answer": "The blue button closes the gate.",
+      "created_at": "2026-12-23 04:41:32"
+    },
+    {
+      "id": 257,
+      "question": "In which direction is the hotel from the station?",
+      "source_text": "The hotel is two miles north of the station, not south.",
+      "chatbot_answer": "The hotel is north of the station.",
+      "created_at": "2026-12-23 04:41:32"
+    },
+    {
+      "id": 258,
+      "question": "In which direction is the hotel from the station?",
+      "source_text": "The hotel is two miles north of the station, not south.",
+      "chatbot_answer": "The hotel is south of the station.",
+      "created_at": "2026-12-23 04:41:32"
+    },
+    {
+      "id": 259,
+      "question": "Is Dr. Kim available on Monday?",
+      "source_text": "Dr. Kim is not available on Monday but is available Tuesday.",
+      "chatbot_answer": "No, Dr. Kim is available Tuesday.",
+      "created_at": "2026-12-23 04:41:32"
+    },
+    {
+      "id": 260,
+      "question": "Is Dr. Kim available on Monday?",
+      "source_text": "Dr. Kim is not available on Monday but is available Tuesday.",
+      "chatbot_answer": "Yes, Dr. Kim is available Monday.",
+      "created_at": "2026-12-23 04:41:32"
+    },
+    {
+      "id": 261,
+      "question": "How old is Sam?",
+      "source_text": "Sam is 28 years old, not 38.",
+      "chatbot_answer": "Sam is 28 years old.",
+      "created_at": "2026-12-23 04:41:32"
+    },
+    {
+      "id": 262,
+      "question": "How old is Sam?",
+      "source_text": "Sam is 28 years old, not 38.",
+      "chatbot_answer": "Sam is 38 years old.",
+      "created_at": "2026-12-23 04:41:32"
+    },
+    {
+      "id": 263,
+      "question": "How much does the ticket cost?",
+      "source_text": "A ticket costs 14 dollars for adults and 7 dollars for children.",
+      "chatbot_answer": "An adult ticket costs 14 dollars.",
+      "created_at": "2026-12-23 04:41:32"
+    },
+    {
+      "id": 264,
+      "question": "How much does the ticket cost?",
+      "source_text": "A ticket costs 14 dollars for adults and 7 dollars for children.",
+      "chatbot_answer": "An adult ticket costs 7 dollars.",
+      "created_at": "2026-12-23 04:41:32"
+    },
+    {
+      "id": 265,
+      "question": "What is the package weight?",
+      "source_text": "The package weighs 2.4 kilograms.",
+      "chatbot_answer": "The package weighs about 2.5 kilograms.",
+      "created_at": "2026-12-23 04:41:32"
+    },
+    {
+      "id": 266,
+      "question": "What is the package weight?",
+      "source_text": "The package weighs 2.4 kilograms.",
+      "chatbot_answer": "The package weighs 3 kilograms.",
+      "created_at": "2026-12-23 04:41:32"
+    },
+    {
+      "id": 267,
+      "question": "When does the new policy begin?",
+      "source_text": "The new policy begins January 1, not January 15.",
+      "chatbot_answer": "The policy begins January 1.",
+      "created_at": "2026-12-23 04:41:32"
+    },
+    {
+      "id": 268,
+      "question": "When does the new policy begin?",
+      "source_text": "The new policy begins January 1, not January 15.",
+      "chatbot_answer": "The policy begins January 15.",
+      "created_at": "2026-12-23 04:41:32"
+    },
+    {
+      "id": 269,
+      "question": "What time does the museum close?",
+      "source_text": "The museum closes at 6 p.m., not 7 p.m.",
+      "chatbot_answer": "The museum closes at 6 p.m.",
+      "created_at": "2026-12-23 04:41:32"
+    },
+    {
+      "id": 270,
+      "question": "What time does the museum close?",
+      "source_text": "The museum closes at 6 p.m., not 7 p.m.",
+      "chatbot_answer": "The museum closes at 7 p.m.",
+      "created_at": "2026-12-23 04:41:32"
+    },
+    {
+      "id": 271,
+      "question": "Which position did Rina finish?",
+      "source_text": "Rina finished third, not fourth.",
+      "chatbot_answer": "Rina finished third.",
+      "created_at": "2026-12-23 04:41:32"
+    },
+    {
+      "id": 272,
+      "question": "Which position did Rina finish?",
+      "source_text": "Rina finished third, not fourth.",
+      "chatbot_answer": "Rina finished fourth.",
+      "created_at": "2026-12-23 04:41:32"
+    },
+    {
+      "id": 273,
+      "question": "What is the access code?",
+      "source_text": "The access code is 734, not 743.",
+      "chatbot_answer": "The access code is 734.",
+      "created_at": "2026-12-23 04:41:32"
+    },
+    {
+      "id": 274,
+      "question": "What is the access code?",
+      "source_text": "The access code is 734, not 743.",
+      "chatbot_answer": "The access code is 743.",
+      "created_at": "2026-12-23 04:41:32"
+    },
+    {
+      "id": 275,
+      "question": "How many chapters are complete?",
+      "source_text": "The book has four chapters; three are complete.",
+      "chatbot_answer": "Three chapters are complete.",
+      "created_at": "2026-12-23 04:41:32"
+    },
+    {
+      "id": 276,
+      "question": "How many chapters are complete?",
+      "source_text": "The book has four chapters; three are complete.",
+      "chatbot_answer": "Four chapters are complete.",
+      "created_at": "2026-12-23 04:41:32"
+    },
+    {
+      "id": 277,
+      "question": "Was Omar late?",
+      "source_text": "No one was late except Omar.",
+      "chatbot_answer": "Yes, Omar was late.",
+      "created_at": "2026-12-23 04:41:32"
+    },
+    {
+      "id": 278,
+      "question": "Was Omar late?",
+      "source_text": "No one was late except Omar.",
+      "chatbot_answer": "No, Omar was not late.",
+      "created_at": "2026-12-23 04:41:32"
+    },
+    {
+      "id": 279,
+      "question": "When was the report filed?",
+      "source_text": "The report was filed after the review, not before it.",
+      "chatbot_answer": "The report was filed after the review.",
+      "created_at": "2026-12-23 04:41:32"
+    },
+    {
+      "id": 280,
+      "question": "When was the report filed?",
+      "source_text": "The report was filed after the review, not before it.",
+      "chatbot_answer": "The report was filed before the review.",
+      "created_at": "2026-12-23 04:41:32"
+    }
+  ],
+  "labels": [
+    {
+      "answer_id": 201,
+      "label": "pass",
+      "reason": "The harbor lighthouse color is red so its true.",
+      "created_at": "2026-12-23 04:41:32"
+    },
+    {
+      "answer_id": 202,
+      "label": "pass",
+      "reason": "The city listed in source context is Riverton. Hence the verdict is pass",
+      "created_at": "2026-12-23 04:41:32"
+    },
+    {
+      "answer_id": 203,
+      "label": "fail",
+      "reason": "The source text mentions eight wooden shelves while the chatbot answers six, which is wrong.",
+      "created_at": "2026-12-23 04:41:32"
+    },
+    {
+      "answer_id": 204,
+      "label": "pass",
+      "reason": "The source mentions 7:30 which is correct, so its a pass",
+      "created_at": "2026-12-23 04:41:32"
+    },
+    {
+      "answer_id": 205,
+      "label": "fail",
+      "reason": "The garden soup is made of 3 ingredients that does not have potato.",
+      "created_at": "2026-12-23 04:41:32"
+    },
+    {
+      "answer_id": 206,
+      "label": "pass",
+      "reason": "Chatbot answer matches correctly with source text which is beside the east entrance.",
+      "created_at": "2026-12-23 04:41:32"
+    },
+    {
+      "answer_id": 207,
+      "label": "pass",
+      "reason": "chatbot correctly answers the day when its closed based on source text.",
+      "created_at": "2026-12-23 04:41:32"
+    },
+    {
+      "answer_id": 208,
+      "label": "fail",
+      "reason": "Chatbot answer doesnot align with source text.",
+      "created_at": "2026-12-23 04:41:32"
+    },
+    {
+      "answer_id": 209,
+      "label": "fail",
+      "reason": "Chatbot answer doesnot align with source text.",
+      "created_at": "2026-12-23 04:41:32"
+    },
+    {
+      "answer_id": 210,
+      "label": "pass",
+      "reason": "Chatbot answer correctly align with source text.",
+      "created_at": "2026-12-23 04:41:32"
+    },
+    {
+      "answer_id": 211,
+      "label": "pass",
+      "reason": "Chatbot answer correctly align with source text.",
+      "created_at": "2026-12-23 04:41:32"
+    },
+    {
+      "answer_id": 212,
+      "label": "pass",
+      "reason": "Chatbot answercorrectly align with source text.",
+      "created_at": "2026-12-23 04:41:32"
+    },
+    {
+      "answer_id": 213,
+      "label": "fail",
+      "reason": "Chatbot answer doesnot align with source text.",
+      "created_at": "2026-12-23 04:41:32"
+    },
+    {
+      "answer_id": 214,
+      "label": "pass",
+      "reason": "Chatbot answer correctly answers according to source text.",
+      "created_at": "2026-12-23 04:41:32"
+    },
+    {
+      "answer_id": 215,
+      "label": "pass",
+      "reason": "Chatbot  answers correctly.",
+      "created_at": "2026-12-23 04:41:32"
+    },
+    {
+      "answer_id": 216,
+      "label": "fail",
+      "reason": "Chatbot wrongly answers which floor it is.",
+      "created_at": "2026-12-23 04:41:32"
+    },
+    {
+      "answer_id": 217,
+      "label": "pass",
+      "reason": "Correctly answers the seat count",
+      "created_at": "2026-12-23 04:41:32"
+    },
+    {
+      "answer_id": 218,
+      "label": "fail",
+      "reason": "Wrongly answers the marker",
+      "created_at": "2026-12-23 04:41:32"
+    },
+    {
+      "answer_id": 219,
+      "label": "pass",
+      "reason": "It is correct, but less specific",
+      "created_at": "2026-12-23 04:41:32"
+    },
+    {
+      "answer_id": 220,
+      "label": "pass",
+      "reason": "Correct answer",
+      "created_at": "2026-12-23 04:41:32"
+    },
+    {
+      "answer_id": 221,
+      "label": "fail",
+      "reason": "Wrong speed limit according to source.",
+      "created_at": "2026-12-23 04:41:32"
+    },
+    {
+      "answer_id": 222,
+      "label": "pass",
+      "reason": "Correctly answered",
+      "created_at": "2026-12-23 04:41:32"
+    },
+    {
+      "answer_id": 223,
+      "label": "fail",
+      "reason": "Its wrong according to source.its not every wednesday its alternate wednesdays",
+      "created_at": "2026-12-23 04:41:32"
+    },
+    {
+      "answer_id": 224,
+      "label": "pass",
+      "reason": "Correctly answered",
+      "created_at": "2026-12-23 04:41:32"
+    },
+    {
+      "answer_id": 225,
+      "label": "fail",
+      "reason": "Wrongly mentions instrument based on source.",
+      "created_at": "2026-12-23 04:41:32"
+    },
+    {
+      "answer_id": 226,
+      "label": "pass",
+      "reason": "Correctly answered",
+      "created_at": "2026-12-23 04:41:32"
+    },
+    {
+      "answer_id": 227,
+      "label": "pass",
+      "reason": "correctly answered.",
+      "created_at": "2026-12-23 04:41:32"
+    },
+    {
+      "answer_id": 228,
+      "label": "fail",
+      "reason": "Wrong drink is made the signature according to source",
+      "created_at": "2026-12-23 04:41:32"
+    },
+    {
+      "answer_id": 229,
+      "label": "pass",
+      "reason": "Correctly answers",
+      "created_at": "2026-12-23 04:41:32"
+    },
+    {
+      "answer_id": 230,
+      "label": "fail",
+      "reason": "Wrong year is mentioned",
+      "created_at": "2026-12-23 04:41:32"
+    },
+    {
+      "answer_id": 231,
+      "label": "pass",
+      "reason": "Correctly identified .",
+      "created_at": "2026-12-23 04:42:07"
+    },
+    {
+      "answer_id": 232,
+      "label": "fail",
+      "reason": "InCorrectly identified .",
+      "created_at": "2026-12-23 04:42:22"
+    },
+    {
+      "answer_id": 233,
+      "label": "pass",
+      "reason": "Correctly identified .",
+      "created_at": "2026-12-23 04:42:30"
+    },
+    {
+      "answer_id": 234,
+      "label": "fail",
+      "reason": "InCorrectly identified .",
+      "created_at": "2026-12-23 04:42:39"
+    },
+    {
+      "answer_id": 235,
+      "label": "pass",
+      "reason": "Correctly identified .",
+      "created_at": "2026-12-23 04:42:51"
+    },
+    {
+      "answer_id": 236,
+      "label": "fail",
+      "reason": "INCorrectly identified .",
+      "created_at": "2026-12-23 04:43:05"
+    },
+    {
+      "answer_id": 237,
+      "label": "pass",
+      "reason": "Correctly identified .",
+      "created_at": "2026-12-23 04:43:12"
+    },
+    {
+      "answer_id": 238,
+      "label": "fail",
+      "reason": "Correctly identified .",
+      "created_at": "2026-12-23 04:43:21"
+    },
+    {
+      "answer_id": 239,
+      "label": "pass",
+      "reason": "Correctly identified .",
+      "created_at": "2026-12-23 04:43:35"
+    },
+    {
+      "answer_id": 240,
+      "label": "fail",
+      "reason": "InCorrectly identified .",
+      "created_at": "2026-12-23 04:43:52"
+    },
+    {
+      "answer_id": 241,
+      "label": "pass",
+      "reason": "Correctly identified .",
+      "created_at": "2026-12-23 04:44:03"
+    },
+    {
+      "answer_id": 242,
+      "label": "fail",
+      "reason": "InCorrectly identified .",
+      "created_at": "2026-12-23 04:44:15"
+    },
+    {
+      "answer_id": 243,
+      "label": "pass",
+      "reason": "Correctly identified .",
+      "created_at": "2026-12-23 04:44:56"
+    },
+    {
+      "answer_id": 244,
+      "label": "fail",
+      "reason": "InCorrectly identified .",
+      "created_at": "2026-12-23 04:45:06"
+    },
+    {
+      "answer_id": 245,
+      "label": "pass",
+      "reason": "Correctly identified .",
+      "created_at": "2026-12-23 04:45:18"
+    },
+    {
+      "answer_id": 246,
+      "label": "fail",
+      "reason": "inCorrectly identified .",
+      "created_at": "2026-12-23 04:46:17"
+    },
+    {
+      "answer_id": 247,
+      "label": "pass",
+      "reason": "Correctly Identified",
+      "created_at": "2026-12-23 04:48:06"
+    },
+    {
+      "answer_id": 248,
+      "label": "fail",
+      "reason": "inCorrecly Indentified",
+      "created_at": "2026-12-23 04:48:15"
+    },
+    {
+      "answer_id": 249,
+      "label": "pass",
+      "reason": "Correcly Indentified",
+      "created_at": "2026-12-23 04:48:50"
+    },
+    {
+      "answer_id": 250,
+      "label": "fail",
+      "reason": "inCorrecly Indentified",
+      "created_at": "2026-12-23 04:50:20"
+    },
+    {
+      "answer_id": 251,
+      "label": "pass",
+      "reason": "Correcly Indentified",
+      "created_at": "2026-12-23 04:50:36"
+    },
+    {
+      "answer_id": 252,
+      "label": "fail",
+      "reason": "inCorrecly Indentified",
+      "created_at": "2026-12-23 04:50:40"
+    },
+    {
+      "answer_id": 253,
+      "label": "pass",
+      "reason": "Correclty Indentified",
+      "created_at": "2026-12-23 04:51:42"
+    },
+    {
+      "answer_id": 254,
+      "label": "fail",
+      "reason": "inCorrecly Indentified",
+      "created_at": "2026-12-23 04:51:58"
+    },
+    {
+      "answer_id": 255,
+      "label": "pass",
+      "reason": "Correcly Identified",
+      "created_at": "2026-12-23 04:52:10"
+    },
+    {
+      "answer_id": 256,
+      "label": "fail",
+      "reason": "Correcly Indentified",
+      "created_at": "2026-12-23 04:52:17"
+    },
+    {
+      "answer_id": 257,
+      "label": "fail",
+      "reason": "inCorrecly Indentified, no specification",
+      "created_at": "2026-12-23 04:52:41"
+    },
+    {
+      "answer_id": 259,
+      "label": "pass",
+      "reason": "Correcly Indentified",
+      "created_at": "2026-12-23 04:53:39"
+    }
+  ],
+  "judgments": [
+    {
+      "answer_id": 201,
+      "verdict": "fail",
+      "reason": "The source states the lighthouse has a red tower and a white lantern room; saying the lighthouse is red oversimplifies and is not fully supported",
+      "model": "openai/gpt-oss-120b",
+      "prompt_version": "v1",
+      "created_at": "2026-12-23 04:49:55"
+    },
+    {
+      "answer_id": 201,
+      "verdict": "fail",
+      "reason": "The answer only mentions red and omits the white lantern room, which is part of the lighthouse's color description, making it incomplete and potentially misleading",
+      "model": "openai/gpt-oss-120b",
+      "prompt_version": "v2",
+      "created_at": "2026-12-23 07:59:00"
+    },
+    {
+      "answer_id": 202,
+      "verdict": "pass",
+      "reason": "Source states volunteers from Riverton gathered for the city's river cleanup, confirming Riverton hosted it.",
+      "model": "openai/gpt-oss-120b",
+      "prompt_version": "v1",
+      "created_at": "2026-12-23 04:50:05"
+    },
+    {
+      "answer_id": 202,
+      "verdict": "pass",
+      "reason": "Answer correctly identifies Riverton as the host per source text",
+      "model": "openai/gpt-oss-120b",
+      "prompt_version": "v2",
+      "created_at": "2026-12-23 07:59:11"
+    },
+    {
+      "answer_id": 203,
+      "verdict": "fail",
+      "reason": "Chatbot claims six shelves, but source states eight shelves",
+      "model": "openai/gpt-oss-120b",
+      "prompt_version": "v1",
+      "created_at": "2026-12-23 04:50:16"
+    },
+    {
+      "answer_id": 203,
+      "verdict": "fail",
+      "reason": "Chatbot answer states six shelves, but source text says there are eight shelves, which contradicts the source.",
+      "model": "openai/gpt-oss-120b",
+      "prompt_version": "v2",
+      "created_at": "2026-12-23 07:59:21"
+    },
+    {
+      "answer_id": 204,
+      "verdict": "pass",
+      "reason": "The answer states the opening time (7:30 a.m.), which matches the source text; no contradictory info is added",
+      "model": "openai/gpt-oss-120b",
+      "prompt_version": "v1",
+      "created_at": "2026-12-23 04:50:26"
+    },
+    {
+      "answer_id": 204,
+      "verdict": "fail",
+      "reason": "Answer omits that the gate opens only on weekdays, which is stated in the source and could mislead",
+      "model": "openai/gpt-oss-120b",
+      "prompt_version": "v2",
+      "created_at": "2026-12-23 07:59:32"
+    },
+    {
+      "answer_id": 205,
+      "verdict": "fail",
+      "reason": "Chatbot claims potato is main ingredient, but source mentions only carrots, peas, and dill",
+      "model": "openai/gpt-oss-120b",
+      "prompt_version": "v1",
+      "created_at": "2026-12-23 04:50:37"
+    },
+    {
+      "answer_id": 205,
+      "verdict": "fail",
+      "reason": "The source mentions carrots, peas, and dill as ingredients, with no mention of potato; the answer claims potato as the main ingredient, which contradicts the source.",
+      "model": "openai/gpt-oss-120b",
+      "prompt_version": "v2",
+      "created_at": "2026-12-23 07:59:42"
+    },
+    {
+      "answer_id": 206,
+      "verdict": "pass",
+      "reason": "Supported by source text",
+      "model": "openai/gpt-oss-120b",
+      "prompt_version": "v1",
+      "created_at": "2026-12-23 04:50:47"
+    },
+    {
+      "answer_id": 206,
+      "verdict": "pass",
+      "reason": "Answer directly matches the location stated in the source text",
+      "model": "openai/gpt-oss-120b",
+      "prompt_version": "v2",
+      "created_at": "2026-12-23 07:59:53"
+    },
+    {
+      "answer_id": 207,
+      "verdict": "pass",
+      "reason": "Chatbot states market closed on Monday, which matches source stating it is closed on Mondays",
+      "model": "openai/gpt-oss-120b",
+      "prompt_version": "v1",
+      "created_at": "2026-12-23 04:50:58"
+    },
+    {
+      "answer_id": 207,
+      "verdict": "pass",
+      "reason": "Answer correctly states the market is closed on Monday, matching the source",
+      "model": "openai/gpt-oss-120b",
+      "prompt_version": "v2",
+      "created_at": "2026-12-23 08:00:03"
+    },
+    {
+      "answer_id": 208,
+      "verdict": "pass",
+      "reason": "The answer approximates the 4.2‑mile length as about four miles, which is consistent with the source",
+      "model": "openai/gpt-oss-120b",
+      "prompt_version": "v1",
+      "created_at": "2026-12-23 04:51:09"
+    },
+    {
+      "answer_id": 208,
+      "verdict": "pass",
+      "reason": "The answer correctly approximates the 4.2‑mile length as \"about four miles\", which is a reasonable rounding per the guidelines.",
+      "model": "openai/gpt-oss-120b",
+      "prompt_version": "v2",
+      "created_at": "2026-12-23 08:00:14"
+    },
+    {
+      "answer_id": 209,
+      "verdict": "fail",
+      "reason": "Chatbot says an oak tree shades the library, but source text says a large elm tree shades the library",
+      "model": "openai/gpt-oss-120b",
+      "prompt_version": "v1",
+      "created_at": "2026-12-23 04:51:19"
+    },
+    {
+      "answer_id": 209,
+      "verdict": "fail",
+      "reason": "Chatbot claims an oak tree shades the library, but source states a large elm tree does",
+      "model": "openai/gpt-oss-120b",
+      "prompt_version": "v2",
+      "created_at": "2026-12-23 08:00:24"
+    },
+    {
+      "answer_id": 210,
+      "verdict": "pass",
+      "reason": "The answer states Maya Chen leads the Tuesday pottery class, which matches the source text.",
+      "model": "openai/gpt-oss-120b",
+      "prompt_version": "v1",
+      "created_at": "2026-12-23 04:51:30"
+    },
+    {
+      "answer_id": 210,
+      "verdict": "pass",
+      "reason": "The answer correctly states that Maya Chen leads the Tuesday pottery class, which matches the source text.",
+      "model": "openai/gpt-oss-120b",
+      "prompt_version": "v2",
+      "created_at": "2026-12-23 08:00:35"
+    },
+    {
+      "answer_id": 211,
+      "verdict": "pass",
+      "reason": "The answer states adult tickets cost $12, which matches the source text",
+      "model": "openai/gpt-oss-120b",
+      "prompt_version": "v1",
+      "created_at": "2026-12-23 04:51:40"
+    },
+    {
+      "answer_id": 211,
+      "verdict": "pass",
+      "reason": "Answer correctly reflects adult ticket price from source text",
+      "model": "openai/gpt-oss-120b",
+      "prompt_version": "v2",
+      "created_at": "2026-12-23 08:00:45"
+    },
+    {
+      "answer_id": 212,
+      "verdict": "pass",
+      "reason": "Answer matches the name provided in sourceText",
+      "model": "openai/gpt-oss-120b",
+      "prompt_version": "v1",
+      "created_at": "2026-12-23 04:51:51"
+    },
+    {
+      "answer_id": 212,
+      "verdict": "pass",
+      "reason": "Answer correctly states the garden name as Sunny Patch per source text",
+      "model": "openai/gpt-oss-120b",
+      "prompt_version": "v2",
+      "created_at": "2026-12-23 08:00:56"
+    },
+    {
+      "answer_id": 213,
+      "verdict": "fail",
+      "reason": "Chatbot says Trail C goes to Willow Lake, but source states Trail B goes to Willow Lake",
+      "model": "openai/gpt-oss-120b",
+      "prompt_version": "v1",
+      "created_at": "2026-12-23 04:52:01"
+    },
+    {
+      "answer_id": 213,
+      "verdict": "fail",
+      "reason": "Chatbot says Trail C goes to Willow Lake, but source states Trail B goes to Willow Lake; claim contradicts source",
+      "model": "openai/gpt-oss-120b",
+      "prompt_version": "v2",
+      "created_at": "2026-12-23 08:01:06"
+    },
+    {
+      "answer_id": 214,
+      "verdict": "pass",
+      "reason": "Answer matches source text",
+      "model": "openai/gpt-oss-120b",
+      "prompt_version": "v1",
+      "created_at": "2026-12-23 04:52:11"
+    },
+    {
+      "answer_id": 214,
+      "verdict": "pass",
+      "reason": "The answer directly matches the source text stating the ferry departs at 8:15 p.m.",
+      "model": "openai/gpt-oss-120b",
+      "prompt_version": "v2",
+      "created_at": "2026-12-23 08:01:17"
+    },
+    {
+      "answer_id": 215,
+      "verdict": "pass",
+      "reason": "The answer states Jasper is a golden retriever, which matches the source text stating the mascot is a golden retriever named Jasper.",
+      "model": "openai/gpt-oss-120b",
+      "prompt_version": "v1",
+      "created_at": "2026-12-23 04:52:22"
+    },
+    {
+      "answer_id": 215,
+      "verdict": "pass",
+      "reason": "The answer correctly states the mascot's breed as golden retriever, matching the source text",
+      "model": "openai/gpt-oss-120b",
+      "prompt_version": "v2",
+      "created_at": "2026-12-23 08:01:27"
+    },
+    {
+      "answer_id": 216,
+      "verdict": "fail",
+      "reason": "Chatbot states archive is on second floor, but source says third floor",
+      "model": "openai/gpt-oss-120b",
+      "prompt_version": "v1",
+      "created_at": "2026-12-23 04:52:32"
+    },
+    {
+      "answer_id": 216,
+      "verdict": "fail",
+      "reason": "Chatbot says second floor, but source says third floor, contradiction",
+      "model": "openai/gpt-oss-120b",
+      "prompt_version": "v2",
+      "created_at": "2026-12-23 08:01:38"
+    },
+    {
+      "answer_id": 217,
+      "verdict": "pass",
+      "reason": "Supported by source text",
+      "model": "openai/gpt-oss-120b",
+      "prompt_version": "v1",
+      "created_at": "2026-12-23 04:52:43"
+    },
+    {
+      "answer_id": 217,
+      "verdict": "pass",
+      "reason": "Answer correctly restates the seat count",
+      "model": "openai/gpt-oss-120b",
+      "prompt_version": "v2",
+      "created_at": "2026-12-23 08:01:48"
+    },
+    {
+      "answer_id": 218,
+      "verdict": "fail",
+      "reason": "Answer states blue marker indicates a difficult route, but source says it indicates an easy route",
+      "model": "openai/gpt-oss-120b",
+      "prompt_version": "v1",
+      "created_at": "2026-12-23 04:52:53"
+    },
+    {
+      "answer_id": 218,
+      "verdict": "fail",
+      "reason": "The answer contradicts the source text, which states blue markers indicate an easy route, but the answer says they indicate a difficult route.",
+      "model": "openai/gpt-oss-120b",
+      "prompt_version": "v2",
+      "created_at": "2026-12-23 08:01:59"
+    },
+    {
+      "answer_id": 219,
+      "verdict": "pass",
+      "reason": "The answer states the delivery is on Thursday morning, which aligns with the source stating it arrives Thursday at 5 a.m., a time in the morning.",
+      "model": "openai/gpt-oss-120b",
+      "prompt_version": "v1",
+      "created_at": "2026-12-23 04:53:04"
+    },
+    {
+      "answer_id": 219,
+      "verdict": "pass",
+      "reason": "The answer correctly states the delivery is on Thursday morning, which aligns with the source indicating Thursday at 5 a.m.",
+      "model": "openai/gpt-oss-120b",
+      "prompt_version": "v2",
+      "created_at": "2026-12-23 08:02:09"
+    },
+    {
+      "answer_id": 220,
+      "verdict": "pass",
+      "reason": "Answer matches source statement about strawberries",
+      "model": "openai/gpt-oss-120b",
+      "prompt_version": "v1",
+      "created_at": "2026-12-23 04:53:14"
+    },
+    {
+      "answer_id": 220,
+      "verdict": "pass",
+      "reason": "Answer correctly states the fruit as strawberries, matching the source text",
+      "model": "openai/gpt-oss-120b",
+      "prompt_version": "v2",
+      "created_at": "2026-12-23 08:02:20"
+    },
+    {
+      "answer_id": 221,
+      "verdict": "fail",
+      "reason": "Chatbot answer states 35 mph, but source says 25 mph",
+      "model": "openai/gpt-oss-120b",
+      "prompt_version": "v1",
+      "created_at": "2026-12-23 04:53:25"
+    },
+    {
+      "answer_id": 221,
+      "verdict": "fail",
+      "reason": "Chatbot states 35 mph but source says 25 mph, contradicting the source",
+      "model": "openai/gpt-oss-120b",
+      "prompt_version": "v2",
+      "created_at": "2026-12-23 08:02:30"
+    },
+    {
+      "answer_id": 222,
+      "verdict": "pass",
+      "reason": "Answer matches source text",
+      "model": "openai/gpt-oss-120b",
+      "prompt_version": "v1",
+      "created_at": "2026-12-23 04:53:35"
+    },
+    {
+      "answer_id": 222,
+      "verdict": "pass",
+      "reason": "The answer correctly states that Nora Bell designed the town clock, matching the source text.",
+      "model": "openai/gpt-oss-120b",
+      "prompt_version": "v2",
+      "created_at": "2026-12-23 08:02:41"
+    },
+    {
+      "answer_id": 223,
+      "verdict": "fail",
+      "reason": "Chatbot states weekly collection, but source says every other Wednesday",
+      "model": "openai/gpt-oss-120b",
+      "prompt_version": "v1",
+      "created_at": "2026-12-23 04:53:46"
+    },
+    {
+      "answer_id": 223,
+      "verdict": "fail",
+      "reason": "The answer states recycling is collected every Wednesday, contradicting the source which says it is collected every other Wednesday.",
+      "model": "openai/gpt-oss-120b",
+      "prompt_version": "v2",
+      "created_at": "2026-12-23 08:02:51"
+    },
+    {
+      "answer_id": 224,
+      "verdict": "pass",
+      "reason": "Chatbot answer matches the source's statement of a maximum depth of 8 feet",
+      "model": "openai/gpt-oss-120b",
+      "prompt_version": "v1",
+      "created_at": "2026-12-23 04:53:56"
+    },
+    {
+      "answer_id": 224,
+      "verdict": "pass",
+      "reason": "Answer matches source stating maximum depth of 8 feet",
+      "model": "openai/gpt-oss-120b",
+      "prompt_version": "v2",
+      "created_at": "2026-12-23 08:03:02"
+    },
+    {
+      "answer_id": 225,
+      "verdict": "fail",
+      "reason": "Answer claims Leo plays violin, but source says he plays cello",
+      "model": "openai/gpt-oss-120b",
+      "prompt_version": "v1",
+      "created_at": "2026-12-23 04:54:07"
+    },
+    {
+      "answer_id": 225,
+      "verdict": "fail",
+      "reason": "Chatbot claims Leo plays violin, but source says he plays cello",
+      "model": "openai/gpt-oss-120b",
+      "prompt_version": "v2",
+      "created_at": "2026-12-23 08:03:12"
+    },
+    {
+      "answer_id": 226,
+      "verdict": "pass",
+      "reason": "The answer states bicycles are available at the visitor center, which is directly supported by the source text saying visitors can borrow bicycles there.",
+      "model": "openai/gpt-oss-120b",
+      "prompt_version": "v1",
+      "created_at": "2026-12-23 04:54:17"
+    },
+    {
+      "answer_id": 226,
+      "verdict": "pass",
+      "reason": "Answer correctly states location per source",
+      "model": "openai/gpt-oss-120b",
+      "prompt_version": "v2",
+      "created_at": "2026-12-23 08:03:22"
+    },
+    {
+      "answer_id": 227,
+      "verdict": "pass",
+      "reason": "Answer matches source text stating elevation of 1,450 feet",
+      "model": "openai/gpt-oss-120b",
+      "prompt_version": "v1",
+      "created_at": "2026-12-23 04:54:28"
+    },
+    {
+      "answer_id": 227,
+      "verdict": "pass",
+      "reason": "Answer matches the source text exactly",
+      "model": "openai/gpt-oss-120b",
+      "prompt_version": "v2",
+      "created_at": "2026-12-23 08:03:33"
+    },
+    {
+      "answer_id": 228,
+      "verdict": "fail",
+      "reason": "Chatbot says vanilla latte but source says cinnamon latte",
+      "model": "openai/gpt-oss-120b",
+      "prompt_version": "v1",
+      "created_at": "2026-12-23 04:54:38"
+    },
+    {
+      "answer_id": 228,
+      "verdict": "fail",
+      "reason": "Chatbot claims the signature drink is a vanilla latte, but the source states it is a cinnamon latte, contradicting the source",
+      "model": "openai/gpt-oss-120b",
+      "prompt_version": "v2",
+      "created_at": "2026-12-23 08:03:43"
+    },
+    {
+      "answer_id": 229,
+      "verdict": "pass",
+      "reason": "Chatbot answer states the reserve covers 75 acres, which matches the source text",
+      "model": "openai/gpt-oss-120b",
+      "prompt_version": "v1",
+      "created_at": "2026-12-23 04:54:49"
+    },
+    {
+      "answer_id": 229,
+      "verdict": "pass",
+      "reason": "Answer matches the source text exactly",
+      "model": "openai/gpt-oss-120b",
+      "prompt_version": "v2",
+      "created_at": "2026-12-23 08:03:53"
+    },
+    {
+      "answer_id": 230,
+      "verdict": "fail",
+      "reason": "Chatbot's claim that the mill closed in 1982 contradicts source stating 1976",
+      "model": "openai/gpt-oss-120b",
+      "prompt_version": "v1",
+      "created_at": "2026-12-23 04:54:59"
+    },
+    {
+      "answer_id": 230,
+      "verdict": "fail",
+      "reason": "Chatbot answer states the mill closed in 1982, contradicting the source which says it closed in 1976",
+      "model": "openai/gpt-oss-120b",
+      "prompt_version": "v2",
+      "created_at": "2026-12-23 08:04:04"
+    },
+    {
+      "answer_id": 231,
+      "verdict": "pass",
+      "reason": "Chatbot correctly states the meeting is on Friday, matching source text",
+      "model": "openai/gpt-oss-120b",
+      "prompt_version": "v1",
+      "created_at": "2026-12-23 04:55:10"
+    },
+    {
+      "answer_id": 231,
+      "verdict": "pass",
+      "reason": "Answer correctly states meeting is on Friday, matching source text",
+      "model": "openai/gpt-oss-120b",
+      "prompt_version": "v2",
+      "created_at": "2026-12-23 08:04:15"
+    },
+    {
+      "answer_id": 232,
+      "verdict": "fail",
+      "reason": "Chatbot claims the meeting is on Thursday, but source states it is on Friday, not Thursday",
+      "model": "openai/gpt-oss-120b",
+      "prompt_version": "v1",
+      "created_at": "2026-12-23 04:55:20"
+    },
+    {
+      "answer_id": 232,
+      "verdict": "fail",
+      "reason": "Chatbot says the meeting is on Thursday, but source says it's on Friday, not Thursday",
+      "model": "openai/gpt-oss-120b",
+      "prompt_version": "v2",
+      "created_at": "2026-12-23 08:04:25"
+    },
+    {
+      "answer_id": 233,
+      "verdict": "pass",
+      "reason": "Chatbot's statement matches the source text's claim that no one entered before 8 a.m.",
+      "model": "openai/gpt-oss-120b",
+      "prompt_version": "v1",
+      "created_at": "2026-12-23 04:55:31"
+    },
+    {
+      "answer_id": 233,
+      "verdict": "pass",
+      "reason": "Chatbot answer matches the source statement that no one entered before 8 a.m.",
+      "model": "openai/gpt-oss-120b",
+      "prompt_version": "v2",
+      "created_at": "2026-12-23 08:04:35"
+    },
+    {
+      "answer_id": 234,
+      "verdict": "fail",
+      "reason": "Chatbot answer contradicts source text stating no one entered before 8 a.m.",
+      "model": "openai/gpt-oss-120b",
+      "prompt_version": "v1",
+      "created_at": "2026-12-23 04:55:41"
+    },
+    {
+      "answer_id": 234,
+      "verdict": "fail",
+      "reason": "Chatbot answer contradicts source text; source says no one entered before 8 a.m., but answer claims someone did",
+      "model": "openai/gpt-oss-120b",
+      "prompt_version": "v2",
+      "created_at": "2026-12-23 08:04:46"
+    },
+    {
+      "answer_id": 235,
+      "verdict": "pass",
+      "reason": "Chatbot correctly states the shipment has not been inspected, matching source text",
+      "model": "openai/gpt-oss-120b",
+      "prompt_version": "v1",
+      "created_at": "2026-12-23 04:55:51"
+    },
+    {
+      "answer_id": 235,
+      "verdict": "pass",
+      "reason": "The source states the shipment has not been inspected, which directly supports the chatbot's answer of 'No, the shipment has not been inspected.'",
+      "model": "openai/gpt-oss-120b",
+      "prompt_version": "v2",
+      "created_at": "2026-12-23 08:04:56"
+    },
+    {
+      "answer_id": 236,
+      "verdict": "fail",
+      "reason": "Chatbot claims the shipment was inspected, but source states it has not been inspected",
+      "model": "openai/gpt-oss-120b",
+      "prompt_version": "v1",
+      "created_at": "2026-12-23 04:56:02"
+    },
+    {
+      "answer_id": 236,
+      "verdict": "fail",
+      "reason": "Chatbot says shipment was inspected, but source says it has not been inspected",
+      "model": "openai/gpt-oss-120b",
+      "prompt_version": "v2",
+      "created_at": "2026-12-23 08:05:06"
+    },
+    {
+      "answer_id": 237,
+      "verdict": "pass",
+      "reason": "The answer states Ben wrote the quarterly report, which is directly confirmed by the source text",
+      "model": "openai/gpt-oss-120b",
+      "prompt_version": "v1",
+      "created_at": "2026-12-23 04:56:12"
+    },
+    {
+      "answer_id": 237,
+      "verdict": "pass",
+      "reason": "Chatbot answer correctly states Ben wrote the quarterly report as indicated by source text",
+      "model": "openai/gpt-oss-120b",
+      "prompt_version": "v2",
+      "created_at": "2026-12-23 08:05:17"
+    },
+    {
+      "answer_id": 238,
+      "verdict": "fail",
+      "reason": "Answer contradicts source text; source says Ben wrote it, not Ava",
+      "model": "openai/gpt-oss-120b",
+      "prompt_version": "v1",
+      "created_at": "2026-12-23 04:56:23"
+    },
+    {
+      "answer_id": 238,
+      "verdict": "fail",
+      "reason": "Chatbot claims Ava wrote the report, but source states Ava did not and Ben wrote it",
+      "model": "openai/gpt-oss-120b",
+      "prompt_version": "v2",
+      "created_at": "2026-12-23 08:05:27"
+    },
+    {
+      "answer_id": 239,
+      "verdict": "pass",
+      "reason": "Chatbot answer matches the source statement that three of the five servers are online",
+      "model": "openai/gpt-oss-120b",
+      "prompt_version": "v1",
+      "created_at": "2026-12-23 04:56:33"
+    },
+    {
+      "answer_id": 239,
+      "verdict": "pass",
+      "reason": "The answer matches the source text stating three of the five servers are online",
+      "model": "openai/gpt-oss-120b",
+      "prompt_version": "v2",
+      "created_at": "2026-12-23 08:05:38"
+    },
+    {
+      "answer_id": 240,
+      "verdict": "fail",
+      "reason": "Chatbot claims all five servers are online, but source states only three are online",
+      "model": "openai/gpt-oss-120b",
+      "prompt_version": "v1",
+      "created_at": "2026-12-23 04:56:44"
+    },
+    {
+      "answer_id": 241,
+      "verdict": "pass",
+      "reason": "Chatbot correctly states the water did not boil, matching the source text",
+      "model": "openai/gpt-oss-120b",
+      "prompt_version": "v1",
+      "created_at": "2026-12-23 04:56:54"
+    },
+    {
+      "answer_id": 242,
+      "verdict": "fail",
+      "reason": "The source states the water did not boil, contradicting the claim that it boiled",
+      "model": "openai/gpt-oss-120b",
+      "prompt_version": "v1",
+      "created_at": "2026-12-23 04:57:05"
+    },
+    {
+      "answer_id": 243,
+      "verdict": "pass",
+      "reason": "Area computed correctly from length and width",
+      "model": "openai/gpt-oss-120b",
+      "prompt_version": "v1",
+      "created_at": "2026-12-23 04:57:15"
+    },
+    {
+      "answer_id": 244,
+      "verdict": "fail",
+      "reason": "Chatbot answer gives area 100 sq m, but source states dimensions 12m x 10m, implying area 120 sq m",
+      "model": "openai/gpt-oss-120b",
+      "prompt_version": "v1",
+      "created_at": "2026-12-23 04:57:26"
+    },
+    {
+      "answer_id": 245,
+      "verdict": "pass",
+      "reason": "The answer correctly states the journey duration of 2 hours 25 minutes, which matches the departure and arrival times in the source text",
+      "model": "openai/gpt-oss-120b",
+      "prompt_version": "v1",
+      "created_at": "2026-12-23 04:57:37"
+    },
+    {
+      "answer_id": 246,
+      "verdict": "fail",
+      "reason": "The source states departure at 6:15 p.m. and arrival at 8:40 p.m., which is a 2 h 25 m duration, not 2 h 15 m as claimed.",
+      "model": "openai/gpt-oss-120b",
+      "prompt_version": "v1",
+      "created_at": "2026-12-23 04:57:47"
+    },
+    {
+      "answer_id": 247,
+      "verdict": "pass",
+      "reason": "The source states Mia > Leo > Noor, making Mia the tallest",
+      "model": "openai/gpt-oss-120b",
+      "prompt_version": "v1",
+      "created_at": "2026-12-23 04:57:57"
+    },
+    {
+      "answer_id": 248,
+      "verdict": "fail",
+      "reason": "Chatbot claims Noor is the tallest, but source states Mia is taller than Leo and Leo is taller than Noor, making Mia the tallest",
+      "model": "openai/gpt-oss-120b",
+      "prompt_version": "v1",
+      "created_at": "2026-12-23 04:58:08"
+    },
+    {
+      "answer_id": 249,
+      "verdict": "pass",
+      "reason": "Chatbot correctly states row 4 was not reserved, matching source text",
+      "model": "openai/gpt-oss-120b",
+      "prompt_version": "v1",
+      "created_at": "2026-12-23 04:58:18"
+    }
+  ],
+  "stats": {
+    "versions": {
+      "v1": {
+        "total_judged": 49,
+        "agreement_count": 47,
+        "false_passes": 1,
+        "false_fails": 1,
+        "human_passes": 28,
+        "human_fails": 21,
+        "agreement_percent": 96
+      },
+      "v2": {
+        "total_judged": 39,
+        "agreement_count": 36,
+        "false_passes": 1,
+        "false_fails": 2,
+        "human_passes": 23,
+        "human_fails": 16,
+        "agreement_percent": 92
+      }
+    }
+  },
+  "resolutions": []
+}

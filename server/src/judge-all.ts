@@ -1,5 +1,5 @@
 import db from "./db/connection";
-import { judgeRecord } from "./judge";
+import { getJudgePromptVersion, judgeRecord } from "./judge";
 
 type JudgeAllRecord = {
   id: number;
@@ -46,8 +46,9 @@ async function judgeWithRateLimitRetry(record: JudgeAllRecord) {
 }
 
 async function main(): Promise<void> {
+  const promptVersion = getJudgePromptVersion();
   const records = db
-    .prepare<[], JudgeAllRecord>(
+    .prepare<[ "v1" | "v2"], JudgeAllRecord>(
       `SELECT
         answers.id,
         answers.question,
@@ -55,18 +56,22 @@ async function main(): Promise<void> {
         answers.chatbot_answer
       FROM answers
       JOIN labels ON labels.answer_id = answers.id
-      LEFT JOIN judgments ON judgments.answer_id = answers.id
+      LEFT JOIN judgments
+        ON judgments.answer_id = answers.id
+        AND judgments.prompt_version = ?
       WHERE judgments.answer_id IS NULL
       ORDER BY answers.id`,
     )
-    .all();
+    .all(promptVersion);
 
   const finishedCount =
     db
-      .prepare<[], { count: number }>(
-        "SELECT COUNT(*) AS count FROM judgments",
+      .prepare<[ "v1" | "v2"], { count: number }>(
+        `SELECT COUNT(*) AS count
+        FROM judgments
+        WHERE prompt_version = ?`,
       )
-      .get()?.count ?? 0;
+      .get(promptVersion)?.count ?? 0;
   const unlabeledCount =
     db
       .prepare<[], { count: number }>(
@@ -85,15 +90,20 @@ async function main(): Promise<void> {
 
     try {
       const result = await judgeWithRateLimitRetry(record);
-      db.prepare<[number, "pass" | "fail", string, string]>(
-        `INSERT INTO judgments (answer_id, verdict, reason, model)
-        VALUES (?, ?, ?, ?)
-        ON CONFLICT(answer_id) DO UPDATE SET
-          verdict = excluded.verdict,
-          reason = excluded.reason,
-          model = excluded.model,
-          created_at = CURRENT_TIMESTAMP`,
-      ).run(record.id, result.verdict, result.reason, result.model);
+      db.prepare<
+        [number, "pass" | "fail", string, string, "v1" | "v2"]
+      >(
+        `INSERT INTO judgments
+          (answer_id, verdict, reason, model, prompt_version)
+        VALUES (?, ?, ?, ?, ?)
+        ON CONFLICT(answer_id, prompt_version) DO NOTHING`,
+      ).run(
+        record.id,
+        result.verdict,
+        result.reason,
+        result.model,
+        result.promptVersion,
+      );
       succeeded += 1;
       console.log(`Judged record ${record.id}`);
     } catch (error) {
