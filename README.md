@@ -4,6 +4,9 @@
 
 The project compares two versions of a prompt that judges whether a chatbot answer is supported by source text. The original app used a server, database, API key, and LLM calls. This demo is a read-only static build that presents the saved results without any of those dependencies.
 
+The live demo shows saved results. The LLM judge runs locally, so no
+API key is exposed. To run it yourself, follow the setup steps below.
+
 ## How it works
 
 The client loads `client/public/demo-data.json`, which contains the saved records, human labels, v1 and v2 judgments, dashboard statistics, and resolutions. The demo displays the source text, chatbot answer, one human label, and the saved verdicts from both prompt versions. It has no server, API key, or LLM call.
